@@ -1,0 +1,12 @@
+.git/
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.bak
+*.baseline
+*.before_*
+*.backup
+logs/
+eval/
+_check.py

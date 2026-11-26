@@ -2,10 +2,6 @@ venv/
 __pycache__/
 *.pyc
 .env
-data/raw/
-data/faiss.index
-data/meta.json
-data/chunks.jsonl
 logs/
 .idea/
 .vscode/
@@ -17,3 +13,11 @@ logs/
 *_backup
 _check.py
 eval/results*.json
+*_before_*
+*.backup*
+users.json
+ollama_test.py
+oop_practice/chat_history.json
+data/*_before_*.jsonl
+data/*_before_*.index
+data/*_before_*.json

@@ -1,0 +1,2116 @@
+[
+  {
+    "id": 0,
+    "url": "https://docs.python.org/3/tutorial/appendix.html#interactive-mode",
+    "anchor": "interactive-mode",
+    "section_title": "Appendix > Interactive Mode",
+    "page_title": "Appendix — Python 3.15.2 documentation"
+  },
+  {
+    "id": 1,
+    "url": "https://docs.python.org/3/tutorial/appendix.html#error-handling",
+    "anchor": "error-handling",
+    "section_title": "Appendix > Interactive Mode > Error Handling",
+    "page_title": "Appendix — Python 3.15.2 documentation"
+  },
+  {
+    "id": 2,
+    "url": "https://docs.python.org/3/tutorial/appendix.html#executable-python-scripts",
+    "anchor": "executable-python-scripts",
+    "section_title": "Appendix > Interactive Mode > Executable Python Scripts",
+    "page_title": "Appendix — Python 3.15.2 documentation"
+  },
+  {
+    "id": 3,
+    "url": "https://docs.python.org/3/tutorial/appendix.html#the-interactive-startup-file",
+    "anchor": "the-interactive-startup-file",
+    "section_title": "Appendix > Interactive Mode > The Interactive Startup File",
+    "page_title": "Appendix — Python 3.15.2 documentation"
+  },
+  {
+    "id": 4,
+    "url": "https://docs.python.org/3/tutorial/appendix.html#the-interactive-startup-file",
+    "anchor": "the-interactive-startup-file",
+    "section_title": "Appendix > Interactive Mode > The Interactive Startup File",
+    "page_title": "Appendix — Python 3.15.2 documentation"
+  },
+  {
+    "id": 5,
+    "url": "https://docs.python.org/3/tutorial/appendix.html#the-customization-modules",
+    "anchor": "the-customization-modules",
+    "section_title": "Appendix > Interactive Mode > The Customization Modules",
+    "page_title": "Appendix — Python 3.15.2 documentation"
+  },
+  {
+    "id": 6,
+    "url": "https://docs.python.org/3/tutorial/appetite.html#whetting-your-appetite",
+    "anchor": "whetting-your-appetite",
+    "section_title": "Whetting Your Appetite",
+    "page_title": "Whetting Your Appetite — Python 3.15.2 documentation"
+  },
+  {
+    "id": 7,
+    "url": "https://docs.python.org/3/tutorial/appetite.html#whetting-your-appetite",
+    "anchor": "whetting-your-appetite",
+    "section_title": "Whetting Your Appetite",
+    "page_title": "Whetting Your Appetite — Python 3.15.2 documentation"
+  },
+  {
+    "id": 8,
+    "url": "https://docs.python.org/3/tutorial/appetite.html#whetting-your-appetite",
+    "anchor": "whetting-your-appetite",
+    "section_title": "Whetting Your Appetite",
+    "page_title": "Whetting Your Appetite — Python 3.15.2 documentation"
+  },
+  {
+    "id": 9,
+    "url": "https://docs.python.org/3/tutorial/appetite.html#whetting-your-appetite",
+    "anchor": "whetting-your-appetite",
+    "section_title": "Whetting Your Appetite",
+    "page_title": "Whetting Your Appetite — Python 3.15.2 documentation"
+  },
+  {
+    "id": 10,
+    "url": "https://docs.python.org/3/tutorial/appetite.html#whetting-your-appetite",
+    "anchor": "whetting-your-appetite",
+    "section_title": "Whetting Your Appetite",
+    "page_title": "Whetting Your Appetite — Python 3.15.2 documentation"
+  },
+  {
+    "id": 11,
+    "url": "https://docs.python.org/3/tutorial/classes.html#classes",
+    "anchor": "classes",
+    "section_title": "Classes",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 12,
+    "url": "https://docs.python.org/3/tutorial/classes.html#classes",
+    "anchor": "classes",
+    "section_title": "Classes",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 13,
+    "url": "https://docs.python.org/3/tutorial/classes.html#a-word-about-names-and-objects",
+    "anchor": "a-word-about-names-and-objects",
+    "section_title": "Classes > A Word About Names and Objects",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 14,
+    "url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces",
+    "anchor": "python-scopes-and-namespaces",
+    "section_title": "Classes > Python Scopes and Namespaces",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 15,
+    "url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces",
+    "anchor": "python-scopes-and-namespaces",
+    "section_title": "Classes > Python Scopes and Namespaces",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 16,
+    "url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces",
+    "anchor": "python-scopes-and-namespaces",
+    "section_title": "Classes > Python Scopes and Namespaces",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 17,
+    "url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces",
+    "anchor": "python-scopes-and-namespaces",
+    "section_title": "Classes > Python Scopes and Namespaces",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 18,
+    "url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces",
+    "anchor": "python-scopes-and-namespaces",
+    "section_title": "Classes > Python Scopes and Namespaces",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 19,
+    "url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces",
+    "anchor": "python-scopes-and-namespaces",
+    "section_title": "Classes > Python Scopes and Namespaces",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 20,
+    "url": "https://docs.python.org/3/tutorial/classes.html#scopes-and-namespaces-example",
+    "anchor": "scopes-and-namespaces-example",
+    "section_title": "Classes > Python Scopes and Namespaces > Scopes and Namespaces Example",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 21,
+    "url": "https://docs.python.org/3/tutorial/classes.html#scopes-and-namespaces-example",
+    "anchor": "scopes-and-namespaces-example",
+    "section_title": "Classes > Python Scopes and Namespaces > Scopes and Namespaces Example",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 22,
+    "url": "https://docs.python.org/3/tutorial/classes.html#a-first-look-at-classes",
+    "anchor": "a-first-look-at-classes",
+    "section_title": "Classes > A First Look at Classes",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 23,
+    "url": "https://docs.python.org/3/tutorial/classes.html#class-definition-syntax",
+    "anchor": "class-definition-syntax",
+    "section_title": "Classes > A First Look at Classes > Class Definition Syntax",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 24,
+    "url": "https://docs.python.org/3/tutorial/classes.html#class-definition-syntax",
+    "anchor": "class-definition-syntax",
+    "section_title": "Classes > A First Look at Classes > Class Definition Syntax",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 25,
+    "url": "https://docs.python.org/3/tutorial/classes.html#class-objects",
+    "anchor": "class-objects",
+    "section_title": "Classes > A First Look at Classes > Class Objects",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 26,
+    "url": "https://docs.python.org/3/tutorial/classes.html#class-objects",
+    "anchor": "class-objects",
+    "section_title": "Classes > A First Look at Classes > Class Objects",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 27,
+    "url": "https://docs.python.org/3/tutorial/classes.html#instance-objects",
+    "anchor": "instance-objects",
+    "section_title": "Classes > A First Look at Classes > Instance Objects",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 28,
+    "url": "https://docs.python.org/3/tutorial/classes.html#method-objects",
+    "anchor": "method-objects",
+    "section_title": "Classes > A First Look at Classes > Method Objects",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 29,
+    "url": "https://docs.python.org/3/tutorial/classes.html#method-objects",
+    "anchor": "method-objects",
+    "section_title": "Classes > A First Look at Classes > Method Objects",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 30,
+    "url": "https://docs.python.org/3/tutorial/classes.html#class-and-instance-variables",
+    "anchor": "class-and-instance-variables",
+    "section_title": "Classes > A First Look at Classes > Class and Instance Variables",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 31,
+    "url": "https://docs.python.org/3/tutorial/classes.html#class-and-instance-variables",
+    "anchor": "class-and-instance-variables",
+    "section_title": "Classes > A First Look at Classes > Class and Instance Variables",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 32,
+    "url": "https://docs.python.org/3/tutorial/classes.html#random-remarks",
+    "anchor": "random-remarks",
+    "section_title": "Classes > Random Remarks",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 33,
+    "url": "https://docs.python.org/3/tutorial/classes.html#random-remarks",
+    "anchor": "random-remarks",
+    "section_title": "Classes > Random Remarks",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 34,
+    "url": "https://docs.python.org/3/tutorial/classes.html#random-remarks",
+    "anchor": "random-remarks",
+    "section_title": "Classes > Random Remarks",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 35,
+    "url": "https://docs.python.org/3/tutorial/classes.html#random-remarks",
+    "anchor": "random-remarks",
+    "section_title": "Classes > Random Remarks",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 36,
+    "url": "https://docs.python.org/3/tutorial/classes.html#inheritance",
+    "anchor": "inheritance",
+    "section_title": "Classes > Inheritance",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 37,
+    "url": "https://docs.python.org/3/tutorial/classes.html#inheritance",
+    "anchor": "inheritance",
+    "section_title": "Classes > Inheritance",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 38,
+    "url": "https://docs.python.org/3/tutorial/classes.html#inheritance",
+    "anchor": "inheritance",
+    "section_title": "Classes > Inheritance",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 39,
+    "url": "https://docs.python.org/3/tutorial/classes.html#multiple-inheritance",
+    "anchor": "multiple-inheritance",
+    "section_title": "Classes > Inheritance > Multiple Inheritance",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 40,
+    "url": "https://docs.python.org/3/tutorial/classes.html#multiple-inheritance",
+    "anchor": "multiple-inheritance",
+    "section_title": "Classes > Inheritance > Multiple Inheritance",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 41,
+    "url": "https://docs.python.org/3/tutorial/classes.html#multiple-inheritance",
+    "anchor": "multiple-inheritance",
+    "section_title": "Classes > Inheritance > Multiple Inheritance",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 42,
+    "url": "https://docs.python.org/3/tutorial/classes.html#private-variables",
+    "anchor": "private-variables",
+    "section_title": "Classes > Private Variables",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 43,
+    "url": "https://docs.python.org/3/tutorial/classes.html#private-variables",
+    "anchor": "private-variables",
+    "section_title": "Classes > Private Variables",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 44,
+    "url": "https://docs.python.org/3/tutorial/classes.html#private-variables",
+    "anchor": "private-variables",
+    "section_title": "Classes > Private Variables",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 45,
+    "url": "https://docs.python.org/3/tutorial/classes.html#odds-and-ends",
+    "anchor": "odds-and-ends",
+    "section_title": "Classes > Odds and Ends",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 46,
+    "url": "https://docs.python.org/3/tutorial/classes.html#iterators",
+    "anchor": "iterators",
+    "section_title": "Classes > Iterators",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 47,
+    "url": "https://docs.python.org/3/tutorial/classes.html#iterators",
+    "anchor": "iterators",
+    "section_title": "Classes > Iterators",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 48,
+    "url": "https://docs.python.org/3/tutorial/classes.html#iterators",
+    "anchor": "iterators",
+    "section_title": "Classes > Iterators",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 49,
+    "url": "https://docs.python.org/3/tutorial/classes.html#generators",
+    "anchor": "generators",
+    "section_title": "Classes > Generators",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 50,
+    "url": "https://docs.python.org/3/tutorial/classes.html#generators",
+    "anchor": "generators",
+    "section_title": "Classes > Generators",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 51,
+    "url": "https://docs.python.org/3/tutorial/classes.html#generator-expressions",
+    "anchor": "generator-expressions",
+    "section_title": "Classes > Generator Expressions",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 52,
+    "url": "https://docs.python.org/3/tutorial/classes.html#generator-expressions",
+    "anchor": "generator-expressions",
+    "section_title": "Classes > Generator Expressions",
+    "page_title": "Classes — Python 3.15.2 documentation"
+  },
+  {
+    "id": 53,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#more-control-flow-tools",
+    "anchor": "more-control-flow-tools",
+    "section_title": "More Control Flow Tools",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 54,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements",
+    "anchor": "if-statements",
+    "section_title": "More Control Flow Tools > if Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 55,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+    "anchor": "for-statements",
+    "section_title": "More Control Flow Tools > for Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 56,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+    "anchor": "for-statements",
+    "section_title": "More Control Flow Tools > for Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 57,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#the-range-function",
+    "anchor": "the-range-function",
+    "section_title": "More Control Flow Tools > The range() Function",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 58,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#the-range-function",
+    "anchor": "the-range-function",
+    "section_title": "More Control Flow Tools > The range() Function",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 59,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#break-and-continue-statements",
+    "anchor": "break-and-continue-statements",
+    "section_title": "More Control Flow Tools > break and continue Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 60,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#else-clauses-on-loops",
+    "anchor": "else-clauses-on-loops",
+    "section_title": "More Control Flow Tools > else Clauses on Loops",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 61,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#else-clauses-on-loops",
+    "anchor": "else-clauses-on-loops",
+    "section_title": "More Control Flow Tools > else Clauses on Loops",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 62,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#pass-statements",
+    "anchor": "pass-statements",
+    "section_title": "More Control Flow Tools > pass Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 63,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements",
+    "anchor": "match-statements",
+    "section_title": "More Control Flow Tools > match Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 64,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements",
+    "anchor": "match-statements",
+    "section_title": "More Control Flow Tools > match Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 65,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements",
+    "anchor": "match-statements",
+    "section_title": "More Control Flow Tools > match Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 66,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements",
+    "anchor": "match-statements",
+    "section_title": "More Control Flow Tools > match Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 67,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements",
+    "anchor": "match-statements",
+    "section_title": "More Control Flow Tools > match Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 68,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements",
+    "anchor": "match-statements",
+    "section_title": "More Control Flow Tools > match Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 69,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#match-statements",
+    "anchor": "match-statements",
+    "section_title": "More Control Flow Tools > match Statements",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 70,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+    "anchor": "defining-functions",
+    "section_title": "More Control Flow Tools > Defining Functions",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 71,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+    "anchor": "defining-functions",
+    "section_title": "More Control Flow Tools > Defining Functions",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 72,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+    "anchor": "defining-functions",
+    "section_title": "More Control Flow Tools > Defining Functions",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 73,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+    "anchor": "defining-functions",
+    "section_title": "More Control Flow Tools > Defining Functions",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 74,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions",
+    "anchor": "more-on-defining-functions",
+    "section_title": "More Control Flow Tools > More on Defining Functions",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 75,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#default-argument-values",
+    "anchor": "default-argument-values",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Default Argument Values",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 76,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#default-argument-values",
+    "anchor": "default-argument-values",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Default Argument Values",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 77,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#keyword-arguments",
+    "anchor": "keyword-arguments",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Keyword Arguments",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 78,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#keyword-arguments",
+    "anchor": "keyword-arguments",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Keyword Arguments",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 79,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#keyword-arguments",
+    "anchor": "keyword-arguments",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Keyword Arguments",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 80,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#keyword-arguments",
+    "anchor": "keyword-arguments",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Keyword Arguments",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 81,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#special-parameters",
+    "anchor": "special-parameters",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 82,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#positional-or-keyword-arguments",
+    "anchor": "positional-or-keyword-arguments",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters > Positional-or-Keyword Arguments",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 83,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#positional-only-parameters",
+    "anchor": "positional-only-parameters",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters > Positional-Only Parameters",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 84,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#keyword-only-arguments",
+    "anchor": "keyword-only-arguments",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters > Keyword-Only Arguments",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 85,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#function-examples",
+    "anchor": "function-examples",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters > Function Examples",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 86,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#function-examples",
+    "anchor": "function-examples",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters > Function Examples",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 87,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#function-examples",
+    "anchor": "function-examples",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters > Function Examples",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 88,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#recap",
+    "anchor": "recap",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Special parameters > Recap",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 89,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#arbitrary-argument-lists",
+    "anchor": "arbitrary-argument-lists",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Arbitrary Argument Lists",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 90,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#unpacking-argument-lists",
+    "anchor": "unpacking-argument-lists",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Unpacking Argument Lists",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 91,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions",
+    "anchor": "lambda-expressions",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Lambda Expressions",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 92,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#documentation-strings",
+    "anchor": "documentation-strings",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Documentation Strings",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 93,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#documentation-strings",
+    "anchor": "documentation-strings",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Documentation Strings",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 94,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#function-annotations",
+    "anchor": "function-annotations",
+    "section_title": "More Control Flow Tools > More on Defining Functions > Function Annotations",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 95,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#intermezzo-coding-style",
+    "anchor": "intermezzo-coding-style",
+    "section_title": "More Control Flow Tools > Intermezzo: Coding Style",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 96,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#intermezzo-coding-style",
+    "anchor": "intermezzo-coding-style",
+    "section_title": "More Control Flow Tools > Intermezzo: Coding Style",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 97,
+    "url": "https://docs.python.org/3/tutorial/controlflow.html#intermezzo-coding-style",
+    "anchor": "intermezzo-coding-style",
+    "section_title": "More Control Flow Tools > Intermezzo: Coding Style",
+    "page_title": "More Control Flow Tools — Python 3.15.2 documentation"
+  },
+  {
+    "id": 98,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#data-structures",
+    "anchor": "data-structures",
+    "section_title": "Data Structures",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 99,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+    "anchor": "more-on-lists",
+    "section_title": "Data Structures > More on Lists",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 100,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+    "anchor": "more-on-lists",
+    "section_title": "Data Structures > More on Lists",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 101,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+    "anchor": "more-on-lists",
+    "section_title": "Data Structures > More on Lists",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 102,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+    "anchor": "more-on-lists",
+    "section_title": "Data Structures > More on Lists",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 103,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#using-lists-as-stacks",
+    "anchor": "using-lists-as-stacks",
+    "section_title": "Data Structures > More on Lists > Using Lists as Stacks",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 104,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#using-lists-as-queues",
+    "anchor": "using-lists-as-queues",
+    "section_title": "Data Structures > More on Lists > Using Lists as Queues",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 105,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+    "anchor": "list-comprehensions",
+    "section_title": "Data Structures > More on Lists > List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 106,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+    "anchor": "list-comprehensions",
+    "section_title": "Data Structures > More on Lists > List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 107,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+    "anchor": "list-comprehensions",
+    "section_title": "Data Structures > More on Lists > List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 108,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+    "anchor": "list-comprehensions",
+    "section_title": "Data Structures > More on Lists > List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 109,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions",
+    "anchor": "nested-list-comprehensions",
+    "section_title": "Data Structures > More on Lists > Nested List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 110,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#nested-list-comprehensions",
+    "anchor": "nested-list-comprehensions",
+    "section_title": "Data Structures > More on Lists > Nested List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 111,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#unpacking-in-lists-and-list-comprehensions",
+    "anchor": "unpacking-in-lists-and-list-comprehensions",
+    "section_title": "Data Structures > More on Lists > Unpacking in Lists and List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 112,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#unpacking-in-lists-and-list-comprehensions",
+    "anchor": "unpacking-in-lists-and-list-comprehensions",
+    "section_title": "Data Structures > More on Lists > Unpacking in Lists and List Comprehensions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 113,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#the-del-statement",
+    "anchor": "the-del-statement",
+    "section_title": "Data Structures > The del statement",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 114,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences",
+    "anchor": "tuples-and-sequences",
+    "section_title": "Data Structures > Tuples and Sequences",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 115,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences",
+    "anchor": "tuples-and-sequences",
+    "section_title": "Data Structures > Tuples and Sequences",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 116,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences",
+    "anchor": "tuples-and-sequences",
+    "section_title": "Data Structures > Tuples and Sequences",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 117,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#sets",
+    "anchor": "sets",
+    "section_title": "Data Structures > Sets",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 118,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#sets",
+    "anchor": "sets",
+    "section_title": "Data Structures > Sets",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 119,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#sets",
+    "anchor": "sets",
+    "section_title": "Data Structures > Sets",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 120,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+    "anchor": "dictionaries",
+    "section_title": "Data Structures > Dictionaries",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 121,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+    "anchor": "dictionaries",
+    "section_title": "Data Structures > Dictionaries",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 122,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+    "anchor": "dictionaries",
+    "section_title": "Data Structures > Dictionaries",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 123,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+    "anchor": "dictionaries",
+    "section_title": "Data Structures > Dictionaries",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 124,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#looping-techniques",
+    "anchor": "looping-techniques",
+    "section_title": "Data Structures > Looping Techniques",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 125,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#looping-techniques",
+    "anchor": "looping-techniques",
+    "section_title": "Data Structures > Looping Techniques",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 126,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#looping-techniques",
+    "anchor": "looping-techniques",
+    "section_title": "Data Structures > Looping Techniques",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 127,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-conditions",
+    "anchor": "more-on-conditions",
+    "section_title": "Data Structures > More on Conditions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 128,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-conditions",
+    "anchor": "more-on-conditions",
+    "section_title": "Data Structures > More on Conditions",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 129,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#comparing-sequences-and-other-types",
+    "anchor": "comparing-sequences-and-other-types",
+    "section_title": "Data Structures > Comparing Sequences and Other Types",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 130,
+    "url": "https://docs.python.org/3/tutorial/datastructures.html#comparing-sequences-and-other-types",
+    "anchor": "comparing-sequences-and-other-types",
+    "section_title": "Data Structures > Comparing Sequences and Other Types",
+    "page_title": "Data Structures — Python 3.15.2 documentation"
+  },
+  {
+    "id": 131,
+    "url": "https://docs.python.org/3/tutorial/errors.html#errors-and-exceptions",
+    "anchor": "errors-and-exceptions",
+    "section_title": "Errors and Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 132,
+    "url": "https://docs.python.org/3/tutorial/errors.html#syntax-errors",
+    "anchor": "syntax-errors",
+    "section_title": "Errors and Exceptions > Syntax Errors",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 133,
+    "url": "https://docs.python.org/3/tutorial/errors.html#exceptions",
+    "anchor": "exceptions",
+    "section_title": "Errors and Exceptions > Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 134,
+    "url": "https://docs.python.org/3/tutorial/errors.html#exceptions",
+    "anchor": "exceptions",
+    "section_title": "Errors and Exceptions > Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 135,
+    "url": "https://docs.python.org/3/tutorial/errors.html#exceptions",
+    "anchor": "exceptions",
+    "section_title": "Errors and Exceptions > Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 136,
+    "url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "anchor": "handling-exceptions",
+    "section_title": "Errors and Exceptions > Handling Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 137,
+    "url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "anchor": "handling-exceptions",
+    "section_title": "Errors and Exceptions > Handling Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 138,
+    "url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "anchor": "handling-exceptions",
+    "section_title": "Errors and Exceptions > Handling Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 139,
+    "url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "anchor": "handling-exceptions",
+    "section_title": "Errors and Exceptions > Handling Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 140,
+    "url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "anchor": "handling-exceptions",
+    "section_title": "Errors and Exceptions > Handling Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 141,
+    "url": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+    "anchor": "handling-exceptions",
+    "section_title": "Errors and Exceptions > Handling Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 142,
+    "url": "https://docs.python.org/3/tutorial/errors.html#raising-exceptions",
+    "anchor": "raising-exceptions",
+    "section_title": "Errors and Exceptions > Raising Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 143,
+    "url": "https://docs.python.org/3/tutorial/errors.html#raising-exceptions",
+    "anchor": "raising-exceptions",
+    "section_title": "Errors and Exceptions > Raising Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 144,
+    "url": "https://docs.python.org/3/tutorial/errors.html#exception-chaining",
+    "anchor": "exception-chaining",
+    "section_title": "Errors and Exceptions > Exception Chaining",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 145,
+    "url": "https://docs.python.org/3/tutorial/errors.html#exception-chaining",
+    "anchor": "exception-chaining",
+    "section_title": "Errors and Exceptions > Exception Chaining",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 146,
+    "url": "https://docs.python.org/3/tutorial/errors.html#exception-chaining",
+    "anchor": "exception-chaining",
+    "section_title": "Errors and Exceptions > Exception Chaining",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 147,
+    "url": "https://docs.python.org/3/tutorial/errors.html#user-defined-exceptions",
+    "anchor": "user-defined-exceptions",
+    "section_title": "Errors and Exceptions > User-defined Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 148,
+    "url": "https://docs.python.org/3/tutorial/errors.html#defining-clean-up-actions",
+    "anchor": "defining-clean-up-actions",
+    "section_title": "Errors and Exceptions > Defining Clean-up Actions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 149,
+    "url": "https://docs.python.org/3/tutorial/errors.html#defining-clean-up-actions",
+    "anchor": "defining-clean-up-actions",
+    "section_title": "Errors and Exceptions > Defining Clean-up Actions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 150,
+    "url": "https://docs.python.org/3/tutorial/errors.html#defining-clean-up-actions",
+    "anchor": "defining-clean-up-actions",
+    "section_title": "Errors and Exceptions > Defining Clean-up Actions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 151,
+    "url": "https://docs.python.org/3/tutorial/errors.html#defining-clean-up-actions",
+    "anchor": "defining-clean-up-actions",
+    "section_title": "Errors and Exceptions > Defining Clean-up Actions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 152,
+    "url": "https://docs.python.org/3/tutorial/errors.html#predefined-clean-up-actions",
+    "anchor": "predefined-clean-up-actions",
+    "section_title": "Errors and Exceptions > Predefined Clean-up Actions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 153,
+    "url": "https://docs.python.org/3/tutorial/errors.html#raising-and-handling-multiple-unrelated-exceptions",
+    "anchor": "raising-and-handling-multiple-unrelated-exceptions",
+    "section_title": "Errors and Exceptions > Raising and Handling Multiple Unrelated Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 154,
+    "url": "https://docs.python.org/3/tutorial/errors.html#raising-and-handling-multiple-unrelated-exceptions",
+    "anchor": "raising-and-handling-multiple-unrelated-exceptions",
+    "section_title": "Errors and Exceptions > Raising and Handling Multiple Unrelated Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 155,
+    "url": "https://docs.python.org/3/tutorial/errors.html#raising-and-handling-multiple-unrelated-exceptions",
+    "anchor": "raising-and-handling-multiple-unrelated-exceptions",
+    "section_title": "Errors and Exceptions > Raising and Handling Multiple Unrelated Exceptions",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 156,
+    "url": "https://docs.python.org/3/tutorial/errors.html#enriching-exceptions-with-notes",
+    "anchor": "enriching-exceptions-with-notes",
+    "section_title": "Errors and Exceptions > Enriching Exceptions with Notes",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 157,
+    "url": "https://docs.python.org/3/tutorial/errors.html#enriching-exceptions-with-notes",
+    "anchor": "enriching-exceptions-with-notes",
+    "section_title": "Errors and Exceptions > Enriching Exceptions with Notes",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 158,
+    "url": "https://docs.python.org/3/tutorial/errors.html#enriching-exceptions-with-notes",
+    "anchor": "enriching-exceptions-with-notes",
+    "section_title": "Errors and Exceptions > Enriching Exceptions with Notes",
+    "page_title": "Errors and Exceptions — Python 3.15.2 documentation"
+  },
+  {
+    "id": 159,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 160,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 161,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 162,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 163,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 164,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 165,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 166,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 167,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#floating-point-arithmetic-issues-and-limitations",
+    "anchor": "floating-point-arithmetic-issues-and-limitations",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 168,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#representation-error",
+    "anchor": "representation-error",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations > Representation Error",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 169,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#representation-error",
+    "anchor": "representation-error",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations > Representation Error",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 170,
+    "url": "https://docs.python.org/3/tutorial/floatingpoint.html#representation-error",
+    "anchor": "representation-error",
+    "section_title": "Floating-Point Arithmetic: Issues and Limitations > Representation Error",
+    "page_title": "Floating-Point Arithmetic: Issues and Limitations — Python 3.15.2 documentation"
+  },
+  {
+    "id": 171,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#input-and-output",
+    "anchor": "input-and-output",
+    "section_title": "Input and output",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 172,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#fancier-output-formatting",
+    "anchor": "fancier-output-formatting",
+    "section_title": "Input and output > Fancier output formatting",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 173,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#fancier-output-formatting",
+    "anchor": "fancier-output-formatting",
+    "section_title": "Input and output > Fancier output formatting",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 174,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#fancier-output-formatting",
+    "anchor": "fancier-output-formatting",
+    "section_title": "Input and output > Fancier output formatting",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 175,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#fancier-output-formatting",
+    "anchor": "fancier-output-formatting",
+    "section_title": "Input and output > Fancier output formatting",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 176,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals",
+    "anchor": "formatted-string-literals",
+    "section_title": "Input and output > Fancier output formatting > Formatted string literals",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 177,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals",
+    "anchor": "formatted-string-literals",
+    "section_title": "Input and output > Fancier output formatting > Formatted string literals",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 178,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#the-string-format-method",
+    "anchor": "the-string-format-method",
+    "section_title": "Input and output > Fancier output formatting > The string format() method",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 179,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#the-string-format-method",
+    "anchor": "the-string-format-method",
+    "section_title": "Input and output > Fancier output formatting > The string format() method",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 180,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#the-string-format-method",
+    "anchor": "the-string-format-method",
+    "section_title": "Input and output > Fancier output formatting > The string format() method",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 181,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#manual-string-formatting",
+    "anchor": "manual-string-formatting",
+    "section_title": "Input and output > Fancier output formatting > Manual string formatting",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 182,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#manual-string-formatting",
+    "anchor": "manual-string-formatting",
+    "section_title": "Input and output > Fancier output formatting > Manual string formatting",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 183,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#old-string-formatting",
+    "anchor": "old-string-formatting",
+    "section_title": "Input and output > Fancier output formatting > Old string formatting",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 184,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+    "anchor": "reading-and-writing-files",
+    "section_title": "Input and output > Reading and writing files",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 185,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+    "anchor": "reading-and-writing-files",
+    "section_title": "Input and output > Reading and writing files",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 186,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+    "anchor": "reading-and-writing-files",
+    "section_title": "Input and output > Reading and writing files",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 187,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects",
+    "anchor": "methods-of-file-objects",
+    "section_title": "Input and output > Reading and writing files > Methods of file objects",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 188,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects",
+    "anchor": "methods-of-file-objects",
+    "section_title": "Input and output > Reading and writing files > Methods of file objects",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 189,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects",
+    "anchor": "methods-of-file-objects",
+    "section_title": "Input and output > Reading and writing files > Methods of file objects",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 190,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#methods-of-file-objects",
+    "anchor": "methods-of-file-objects",
+    "section_title": "Input and output > Reading and writing files > Methods of file objects",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 191,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#saving-structured-data-with-json",
+    "anchor": "saving-structured-data-with-json",
+    "section_title": "Input and output > Reading and writing files > Saving structured data with json",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 192,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#saving-structured-data-with-json",
+    "anchor": "saving-structured-data-with-json",
+    "section_title": "Input and output > Reading and writing files > Saving structured data with json",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 193,
+    "url": "https://docs.python.org/3/tutorial/inputoutput.html#saving-structured-data-with-json",
+    "anchor": "saving-structured-data-with-json",
+    "section_title": "Input and output > Reading and writing files > Saving structured data with json",
+    "page_title": "Input and output — Python 3.15.2 documentation"
+  },
+  {
+    "id": 194,
+    "url": "https://docs.python.org/3/tutorial/interactive.html#interactive-input-editing-and-history-substitution",
+    "anchor": "interactive-input-editing-and-history-substitution",
+    "section_title": "Interactive Input Editing and History Substitution",
+    "page_title": "Interactive Input Editing and History Substitution — Python 3.15.2 documentation"
+  },
+  {
+    "id": 195,
+    "url": "https://docs.python.org/3/tutorial/interactive.html#tab-completion-and-history-editing",
+    "anchor": "tab-completion-and-history-editing",
+    "section_title": "Interactive Input Editing and History Substitution > Tab Completion and History Editing",
+    "page_title": "Interactive Input Editing and History Substitution — Python 3.15.2 documentation"
+  },
+  {
+    "id": 196,
+    "url": "https://docs.python.org/3/tutorial/interactive.html#alternatives-to-the-interactive-interpreter",
+    "anchor": "alternatives-to-the-interactive-interpreter",
+    "section_title": "Interactive Input Editing and History Substitution > Alternatives to the Interactive Interpreter",
+    "page_title": "Interactive Input Editing and History Substitution — Python 3.15.2 documentation"
+  },
+  {
+    "id": 197,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#invoking-the-interpreter",
+    "anchor": "invoking-the-interpreter",
+    "section_title": "Using the Python Interpreter > Invoking the Interpreter",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 198,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#invoking-the-interpreter",
+    "anchor": "invoking-the-interpreter",
+    "section_title": "Using the Python Interpreter > Invoking the Interpreter",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 199,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#invoking-the-interpreter",
+    "anchor": "invoking-the-interpreter",
+    "section_title": "Using the Python Interpreter > Invoking the Interpreter",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 200,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#argument-passing",
+    "anchor": "argument-passing",
+    "section_title": "Using the Python Interpreter > Invoking the Interpreter > Argument Passing",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 201,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#interactive-mode",
+    "anchor": "interactive-mode",
+    "section_title": "Using the Python Interpreter > Invoking the Interpreter > Interactive Mode",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 202,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#interactive-mode",
+    "anchor": "interactive-mode",
+    "section_title": "Using the Python Interpreter > Invoking the Interpreter > Interactive Mode",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 203,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#source-code-encoding",
+    "anchor": "source-code-encoding",
+    "section_title": "Using the Python Interpreter > The Interpreter and Its Environment > Source Code Encoding",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 204,
+    "url": "https://docs.python.org/3/tutorial/interpreter.html#source-code-encoding",
+    "anchor": "source-code-encoding",
+    "section_title": "Using the Python Interpreter > The Interpreter and Its Environment > Source Code Encoding",
+    "page_title": "Using the Python Interpreter — Python 3.15.2 documentation"
+  },
+  {
+    "id": 205,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#an-informal-introduction-to-python",
+    "anchor": "an-informal-introduction-to-python",
+    "section_title": "An Informal Introduction to Python",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 206,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#an-informal-introduction-to-python",
+    "anchor": "an-informal-introduction-to-python",
+    "section_title": "An Informal Introduction to Python",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 207,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator",
+    "anchor": "using-python-as-a-calculator",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 208,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#numbers",
+    "anchor": "numbers",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Numbers",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 209,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#numbers",
+    "anchor": "numbers",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Numbers",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 210,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#numbers",
+    "anchor": "numbers",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Numbers",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 211,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 212,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 213,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 214,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 215,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 216,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 217,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 218,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#text",
+    "anchor": "text",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Text",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 219,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#lists",
+    "anchor": "lists",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Lists",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 220,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#lists",
+    "anchor": "lists",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Lists",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 221,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#lists",
+    "anchor": "lists",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Lists",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 222,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#lists",
+    "anchor": "lists",
+    "section_title": "An Informal Introduction to Python > Using Python as a Calculator > Lists",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 223,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#first-steps-towards-programming",
+    "anchor": "first-steps-towards-programming",
+    "section_title": "An Informal Introduction to Python > First Steps Towards Programming",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 224,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#first-steps-towards-programming",
+    "anchor": "first-steps-towards-programming",
+    "section_title": "An Informal Introduction to Python > First Steps Towards Programming",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 225,
+    "url": "https://docs.python.org/3/tutorial/introduction.html#first-steps-towards-programming",
+    "anchor": "first-steps-towards-programming",
+    "section_title": "An Informal Introduction to Python > First Steps Towards Programming",
+    "page_title": "An Informal Introduction to Python — Python 3.15.2 documentation"
+  },
+  {
+    "id": 226,
+    "url": "https://docs.python.org/3/tutorial/modules.html#modules",
+    "anchor": "modules",
+    "section_title": "Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 227,
+    "url": "https://docs.python.org/3/tutorial/modules.html#modules",
+    "anchor": "modules",
+    "section_title": "Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 228,
+    "url": "https://docs.python.org/3/tutorial/modules.html#modules",
+    "anchor": "modules",
+    "section_title": "Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 229,
+    "url": "https://docs.python.org/3/tutorial/modules.html#more-on-modules",
+    "anchor": "more-on-modules",
+    "section_title": "Modules > More on Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 230,
+    "url": "https://docs.python.org/3/tutorial/modules.html#more-on-modules",
+    "anchor": "more-on-modules",
+    "section_title": "Modules > More on Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 231,
+    "url": "https://docs.python.org/3/tutorial/modules.html#more-on-modules",
+    "anchor": "more-on-modules",
+    "section_title": "Modules > More on Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 232,
+    "url": "https://docs.python.org/3/tutorial/modules.html#executing-modules-as-scripts",
+    "anchor": "executing-modules-as-scripts",
+    "section_title": "Modules > More on Modules > Executing modules as scripts",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 233,
+    "url": "https://docs.python.org/3/tutorial/modules.html#the-module-search-path",
+    "anchor": "the-module-search-path",
+    "section_title": "Modules > More on Modules > The Module Search Path",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 234,
+    "url": "https://docs.python.org/3/tutorial/modules.html#the-module-search-path",
+    "anchor": "the-module-search-path",
+    "section_title": "Modules > More on Modules > The Module Search Path",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 235,
+    "url": "https://docs.python.org/3/tutorial/modules.html#compiled-python-files",
+    "anchor": "compiled-python-files",
+    "section_title": "Modules > More on Modules > “Compiled” Python files",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 236,
+    "url": "https://docs.python.org/3/tutorial/modules.html#compiled-python-files",
+    "anchor": "compiled-python-files",
+    "section_title": "Modules > More on Modules > “Compiled” Python files",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 237,
+    "url": "https://docs.python.org/3/tutorial/modules.html#standard-modules",
+    "anchor": "standard-modules",
+    "section_title": "Modules > Standard Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 238,
+    "url": "https://docs.python.org/3/tutorial/modules.html#standard-modules",
+    "anchor": "standard-modules",
+    "section_title": "Modules > Standard Modules",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 239,
+    "url": "https://docs.python.org/3/tutorial/modules.html#the-dir-function",
+    "anchor": "the-dir-function",
+    "section_title": "Modules > The dir() Function",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 240,
+    "url": "https://docs.python.org/3/tutorial/modules.html#the-dir-function",
+    "anchor": "the-dir-function",
+    "section_title": "Modules > The dir() Function",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 241,
+    "url": "https://docs.python.org/3/tutorial/modules.html#the-dir-function",
+    "anchor": "the-dir-function",
+    "section_title": "Modules > The dir() Function",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 242,
+    "url": "https://docs.python.org/3/tutorial/modules.html#the-dir-function",
+    "anchor": "the-dir-function",
+    "section_title": "Modules > The dir() Function",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 243,
+    "url": "https://docs.python.org/3/tutorial/modules.html#the-dir-function",
+    "anchor": "the-dir-function",
+    "section_title": "Modules > The dir() Function",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 244,
+    "url": "https://docs.python.org/3/tutorial/modules.html#packages",
+    "anchor": "packages",
+    "section_title": "Modules > Packages",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 245,
+    "url": "https://docs.python.org/3/tutorial/modules.html#packages",
+    "anchor": "packages",
+    "section_title": "Modules > Packages",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 246,
+    "url": "https://docs.python.org/3/tutorial/modules.html#packages",
+    "anchor": "packages",
+    "section_title": "Modules > Packages",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 247,
+    "url": "https://docs.python.org/3/tutorial/modules.html#packages",
+    "anchor": "packages",
+    "section_title": "Modules > Packages",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 248,
+    "url": "https://docs.python.org/3/tutorial/modules.html#packages",
+    "anchor": "packages",
+    "section_title": "Modules > Packages",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 249,
+    "url": "https://docs.python.org/3/tutorial/modules.html#importing-from-a-package",
+    "anchor": "importing-from-a-package",
+    "section_title": "Modules > Packages > Importing * From a Package",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 250,
+    "url": "https://docs.python.org/3/tutorial/modules.html#importing-from-a-package",
+    "anchor": "importing-from-a-package",
+    "section_title": "Modules > Packages > Importing * From a Package",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 251,
+    "url": "https://docs.python.org/3/tutorial/modules.html#importing-from-a-package",
+    "anchor": "importing-from-a-package",
+    "section_title": "Modules > Packages > Importing * From a Package",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 252,
+    "url": "https://docs.python.org/3/tutorial/modules.html#importing-from-a-package",
+    "anchor": "importing-from-a-package",
+    "section_title": "Modules > Packages > Importing * From a Package",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 253,
+    "url": "https://docs.python.org/3/tutorial/modules.html#intra-package-references",
+    "anchor": "intra-package-references",
+    "section_title": "Modules > Packages > Intra-package References",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 254,
+    "url": "https://docs.python.org/3/tutorial/modules.html#intra-package-references",
+    "anchor": "intra-package-references",
+    "section_title": "Modules > Packages > Intra-package References",
+    "page_title": "Modules — Python 3.15.2 documentation"
+  },
+  {
+    "id": 255,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#operating-system-interface",
+    "anchor": "operating-system-interface",
+    "section_title": "Brief tour of the standard library > Operating system interface",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 256,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#operating-system-interface",
+    "anchor": "operating-system-interface",
+    "section_title": "Brief tour of the standard library > Operating system interface",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 257,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#file-wildcards",
+    "anchor": "file-wildcards",
+    "section_title": "Brief tour of the standard library > File wildcards",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 258,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#command-line-arguments",
+    "anchor": "command-line-arguments",
+    "section_title": "Brief tour of the standard library > Command-line arguments",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 259,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#command-line-arguments",
+    "anchor": "command-line-arguments",
+    "section_title": "Brief tour of the standard library > Command-line arguments",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 260,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#error-output-redirection-and-program-termination",
+    "anchor": "error-output-redirection-and-program-termination",
+    "section_title": "Brief tour of the standard library > Error output redirection and program termination",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 261,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#string-pattern-matching",
+    "anchor": "string-pattern-matching",
+    "section_title": "Brief tour of the standard library > String pattern matching",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 262,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#mathematics",
+    "anchor": "mathematics",
+    "section_title": "Brief tour of the standard library > Mathematics",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 263,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#mathematics",
+    "anchor": "mathematics",
+    "section_title": "Brief tour of the standard library > Mathematics",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 264,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#internet-access",
+    "anchor": "internet-access",
+    "section_title": "Brief tour of the standard library > Internet access",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 265,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#internet-access",
+    "anchor": "internet-access",
+    "section_title": "Brief tour of the standard library > Internet access",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 266,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#dates-and-times",
+    "anchor": "dates-and-times",
+    "section_title": "Brief tour of the standard library > Dates and times",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 267,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#data-compression",
+    "anchor": "data-compression",
+    "section_title": "Brief tour of the standard library > Data compression",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 268,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#performance-measurement",
+    "anchor": "performance-measurement",
+    "section_title": "Brief tour of the standard library > Performance measurement",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 269,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#quality-control",
+    "anchor": "quality-control",
+    "section_title": "Brief tour of the standard library > Quality control",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 270,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#quality-control",
+    "anchor": "quality-control",
+    "section_title": "Brief tour of the standard library > Quality control",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 271,
+    "url": "https://docs.python.org/3/tutorial/stdlib.html#batteries-included",
+    "anchor": "batteries-included",
+    "section_title": "Brief tour of the standard library > Batteries included",
+    "page_title": "Brief tour of the standard library — Python 3.15.2 documentation"
+  },
+  {
+    "id": 272,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#brief-tour-of-the-standard-library-part-ii",
+    "anchor": "brief-tour-of-the-standard-library-part-ii",
+    "section_title": "Brief tour of the standard library — part II",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 273,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#output-formatting",
+    "anchor": "output-formatting",
+    "section_title": "Brief tour of the standard library — part II > Output formatting",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 274,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#output-formatting",
+    "anchor": "output-formatting",
+    "section_title": "Brief tour of the standard library — part II > Output formatting",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 275,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#templating",
+    "anchor": "templating",
+    "section_title": "Brief tour of the standard library — part II > Templating",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 276,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#templating",
+    "anchor": "templating",
+    "section_title": "Brief tour of the standard library — part II > Templating",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 277,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#templating",
+    "anchor": "templating",
+    "section_title": "Brief tour of the standard library — part II > Templating",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 278,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#working-with-binary-data-record-layouts",
+    "anchor": "working-with-binary-data-record-layouts",
+    "section_title": "Brief tour of the standard library — part II > Working with binary data record layouts",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 279,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#multi-threading",
+    "anchor": "multi-threading",
+    "section_title": "Brief tour of the standard library — part II > Multi-threading",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 280,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#multi-threading",
+    "anchor": "multi-threading",
+    "section_title": "Brief tour of the standard library — part II > Multi-threading",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 281,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#logging",
+    "anchor": "logging",
+    "section_title": "Brief tour of the standard library — part II > Logging",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 282,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#logging",
+    "anchor": "logging",
+    "section_title": "Brief tour of the standard library — part II > Logging",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 283,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#weak-references",
+    "anchor": "weak-references",
+    "section_title": "Brief tour of the standard library — part II > Weak references",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 284,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#weak-references",
+    "anchor": "weak-references",
+    "section_title": "Brief tour of the standard library — part II > Weak references",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 285,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#tools-for-working-with-lists",
+    "anchor": "tools-for-working-with-lists",
+    "section_title": "Brief tour of the standard library — part II > Tools for working with lists",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 286,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#tools-for-working-with-lists",
+    "anchor": "tools-for-working-with-lists",
+    "section_title": "Brief tour of the standard library — part II > Tools for working with lists",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 287,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#tools-for-working-with-lists",
+    "anchor": "tools-for-working-with-lists",
+    "section_title": "Brief tour of the standard library — part II > Tools for working with lists",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 288,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#decimal-floating-point-arithmetic",
+    "anchor": "decimal-floating-point-arithmetic",
+    "section_title": "Brief tour of the standard library — part II > Decimal floating-point arithmetic",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 289,
+    "url": "https://docs.python.org/3/tutorial/stdlib2.html#decimal-floating-point-arithmetic",
+    "anchor": "decimal-floating-point-arithmetic",
+    "section_title": "Brief tour of the standard library — part II > Decimal floating-point arithmetic",
+    "page_title": "Brief tour of the standard library — part II — Python 3.15.2 documentation"
+  },
+  {
+    "id": 290,
+    "url": "https://docs.python.org/3/tutorial/venv.html#introduction",
+    "anchor": "introduction",
+    "section_title": "Virtual Environments and Packages > Introduction",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 291,
+    "url": "https://docs.python.org/3/tutorial/venv.html#introduction",
+    "anchor": "introduction",
+    "section_title": "Virtual Environments and Packages > Introduction",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 292,
+    "url": "https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments",
+    "anchor": "creating-virtual-environments",
+    "section_title": "Virtual Environments and Packages > Creating Virtual Environments",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 293,
+    "url": "https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments",
+    "anchor": "creating-virtual-environments",
+    "section_title": "Virtual Environments and Packages > Creating Virtual Environments",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 294,
+    "url": "https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments",
+    "anchor": "creating-virtual-environments",
+    "section_title": "Virtual Environments and Packages > Creating Virtual Environments",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 295,
+    "url": "https://docs.python.org/3/tutorial/venv.html#managing-packages-with-pip",
+    "anchor": "managing-packages-with-pip",
+    "section_title": "Virtual Environments and Packages > Managing Packages with pip",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 296,
+    "url": "https://docs.python.org/3/tutorial/venv.html#managing-packages-with-pip",
+    "anchor": "managing-packages-with-pip",
+    "section_title": "Virtual Environments and Packages > Managing Packages with pip",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 297,
+    "url": "https://docs.python.org/3/tutorial/venv.html#managing-packages-with-pip",
+    "anchor": "managing-packages-with-pip",
+    "section_title": "Virtual Environments and Packages > Managing Packages with pip",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 298,
+    "url": "https://docs.python.org/3/tutorial/venv.html#managing-packages-with-pip",
+    "anchor": "managing-packages-with-pip",
+    "section_title": "Virtual Environments and Packages > Managing Packages with pip",
+    "page_title": "Virtual Environments and Packages — Python 3.15.2 documentation"
+  },
+  {
+    "id": 299,
+    "url": "https://docs.python.org/3/tutorial/whatnow.html#what-now",
+    "anchor": "what-now",
+    "section_title": "What Now?",
+    "page_title": "What Now? — Python 3.15.2 documentation"
+  },
+  {
+    "id": 300,
+    "url": "https://docs.python.org/3/tutorial/whatnow.html#what-now",
+    "anchor": "what-now",
+    "section_title": "What Now?",
+    "page_title": "What Now? — Python 3.15.2 documentation"
+  },
+  {
+    "id": 301,
+    "url": "https://docs.python.org/3/tutorial/whatnow.html#what-now",
+    "anchor": "what-now",
+    "section_title": "What Now?",
+    "page_title": "What Now? — Python 3.15.2 documentation"
+  }
+]

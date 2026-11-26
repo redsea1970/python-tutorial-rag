@@ -1,0 +1,17 @@
+
+services:
+  rag-bot:
+    build: .
+    container_name: python-tutorial-rag
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      HF_HOME: /cache/huggingface
+      OLLAMA_URL: http://host.docker.internal:11434/api/generate
+    volumes:
+      - huggingface_cache:/cache/huggingface
+      - ./logs:/app/logs
+
+volumes:
+  huggingface_cache:

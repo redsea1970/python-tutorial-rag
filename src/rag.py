@@ -6,17 +6,24 @@ import faiss
 import numpy as np
 from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer
+import requests
+import os
 
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-INDEX = Path("data/faiss.index")
-META = Path("data/meta.json")
-CHUNKS = Path("data/chunks.jsonl")
+ROOT = Path(__file__).resolve().parent.parent
+
+INDEX = ROOT / "data" / "faiss.index"
+META = ROOT / "data" / "meta.json"
+CHUNKS = ROOT / "data" / "chunks.jsonl"
 
 THRESHOLD = 0.35
 CANDIDATES = 40
 RRF_K = 60
-TITLE_WEIGHT = 2.0
-EXACT_TITLE_WEIGHT = 0.01
+TITLE_WEIGHT = 0.5
+EXACT_TITLE_WEIGHT = 0.05
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/api/generate")
+LLM_MODEL = "qwen2.5:3b"
+LLM_TIMEOUT = 300
 
 _model = None
 _index = None
@@ -27,6 +34,14 @@ _title_bm25 = None
 
 
 def _normalize_token(word):
+    special = {
+        "defining": "define",
+        "definition": "define",
+    }
+
+    if word in special:
+        return special[word]
+
     if word.endswith("ies") and len(word) > 4:
         return word[:-3] + "y"
 
@@ -34,7 +49,10 @@ def _normalize_token(word):
         return word[:-2]
 
     if word.endswith("ing") and len(word) > 5:
-        return word[:-3]
+        word = word[:-3]
+        if len(word) > 2 and word[-1] == word[-2]:
+            word = word[:-1]
+        return word
 
     if word.endswith("ed") and len(word) > 4:
         return word[:-2]
@@ -51,9 +69,29 @@ def _tokenize(text):
 
 
 STOPWORDS = {
-    "what", "is", "a", "an", "the", "how", "do", "does",
-    "i", "to", "with", "and", "of", "in", "for", "from",
-    "on", "have", "has", "are", "can", "my", "your",
+    "what",
+    "is",
+    "a",
+    "an",
+    "the",
+    "how",
+    "do",
+    "does",
+    "i",
+    "to",
+    "with",
+    "and",
+    "of",
+    "in",
+    "for",
+    "from",
+    "on",
+    "have",
+    "has",
+    "are",
+    "can",
+    "my",
+    "your",
 }
 
 
@@ -73,13 +111,14 @@ def _exact_title_score(query, title):
         return 0.0
 
     overlap = len(query_words & title_words)
-    precision = overlap / len(title_words)
-    recall = overlap / len(query_words)
 
-    if precision + recall == 0:
+    if overlap == 0:
         return 0.0
 
-    return 2 * precision * recall / (precision + recall)
+    query_coverage = overlap / len(query_words)
+    title_coverage = overlap / len(title_words)
+
+    return query_coverage * title_coverage
 
 
 def _load():
@@ -99,8 +138,7 @@ def _load():
         ]
 
         titles = [
-            _tokenize(c["section_title"] + " " + c["page_title"])
-            for c in _chunks
+            _tokenize(c["section_title"] + " " + c["page_title"]) for c in _chunks
         ]
 
         _bm25 = BM25Okapi(documents)
@@ -109,11 +147,7 @@ def _load():
 
 def _rank_map(scores, limit):
     ids = np.argsort(scores)[::-1][:limit]
-    return {
-        int(i): float(scores[i])
-        for i in ids
-        if scores[i] > 0
-    }
+    return {int(i): float(scores[i]) for i in ids if scores[i] > 0}
 
 
 def _rank_positions(scores):
@@ -123,8 +157,9 @@ def _rank_positions(scores):
 
 def retrieve(query, k=5):
     _load()
+    search_query = translate_query(query)
 
-    tokens = _tokenize(query)
+    tokens = _tokenize(search_query)
 
     bm25_scores = _bm25.get_scores(tokens)
     title_scores = _title_bm25.get_scores(tokens)
@@ -132,10 +167,7 @@ def retrieve(query, k=5):
     bm25 = _rank_map(bm25_scores, CANDIDATES)
     title = _rank_map(title_scores, CANDIDATES)
 
-    q = _model.encode(
-        [query],
-        convert_to_numpy=True
-    ).astype("float32")
+    q = _model.encode([search_query], convert_to_numpy=True).astype("float32")
 
     faiss.normalize_L2(q)
 
@@ -169,19 +201,22 @@ def retrieve(query, k=5):
             rrf_score += TITLE_WEIGHT / (RRF_K + title_ranks[i])
 
         exact_title_score = _exact_title_score(
-            query,
+            search_query,
             _chunks[i]["section_title"],
         )
+
         rrf_score += EXACT_TITLE_WEIGHT * exact_title_score
 
-        ranked.append({
-            "rrf_score": rrf_score,
-            "semantic_score": semantic.get(i, 0.0),
-            "bm25_score": bm25.get(i, 0.0),
-            "title_score": title.get(i, 0.0),
-            "exact_title_score": exact_title_score,
-            "id": i,
-        })
+        ranked.append(
+            {
+                "rrf_score": rrf_score,
+                "semantic_score": semantic.get(i, 0.0),
+                "bm25_score": bm25.get(i, 0.0),
+                "title_score": title.get(i, 0.0),
+                "exact_title_score": exact_title_score,
+                "id": i,
+            }
+        )
 
     ranked.sort(
         key=lambda x: (
@@ -199,53 +234,310 @@ def retrieve(query, k=5):
         m = _meta[i]
         c = _chunks[i]
 
-        out.append({
-            "score": float(item["rrf_score"]),
-            "rrf_score": float(item["rrf_score"]),
-            "semantic_score": float(item["semantic_score"]),
-            "bm25_score": float(item["bm25_score"]),
-            "title_score": float(item["title_score"]),
-            "exact_title_score": float(item["exact_title_score"]),
-            "id": m["id"],
-            "url": m["url"],
-            "section_title": m["section_title"],
-            "text": c["text"],
-        })
+        out.append(
+            {
+                "score": float(item["rrf_score"]),
+                "rrf_score": float(item["rrf_score"]),
+                "semantic_score": float(item["semantic_score"]),
+                "bm25_score": float(item["bm25_score"]),
+                "title_score": float(item["title_score"]),
+                "exact_title_score": float(item["exact_title_score"]),
+                "id": m["id"],
+                "url": m["url"],
+                "section_title": m["section_title"],
+                "text": c["text"],
+                "search_query": search_query,
+            }
+        )
 
     return out
 
 
+def translate_query(query):
+    prompt = f"""
+Translate the following Python programming question
+into English for searching technical documentation.
+
+Rules:
+1. Preserve the exact technical meaning.
+2. Do not answer the question.
+3. Return only the translated search query.
+4. Keep Python keywords and technical terms in English.
+5. Use terminology commonly found in official Python documentation.
+6. For questions about creating a Python function, use
+   "define a function" or "function definition".
+7. Prefer terminology from Python documentation section titles.
+
+Question:
+{query}
+"""
+
+    try:
+        response = requests.post(
+            OLLAMA_URL,
+            json={
+                "model": LLM_MODEL,
+                "prompt": prompt,
+                "stream": False,
+                "options": {
+                    "temperature": 0,
+                    "num_predict": 100,
+                },
+            },
+            timeout=LLM_TIMEOUT,
+        )
+
+        response.raise_for_status()
+
+        translated = response.json()["response"].strip()
+        return translated if translated else query
+
+    except requests.RequestException:
+        return query
+
+
+def generate_answer(query, hits):
+    context_parts = []
+
+    for hit in hits:
+        context_parts.append(
+            f"Раздел: {hit['section_title']}\n" f"Документация:\n{hit['text']}"
+        )
+
+    context = "\n\n---\n\n".join(context_parts)
+
+    prompt = f"""
+Ты — технический AI-ассистент по Python.
+
+Ответь на вопрос пользователя, используя только
+предоставленную документацию.
+
+Правила:
+1. Отвечай на русском языке.
+2. Используй только предоставленную документацию.
+3. Не придумывай факты, примеры или код.
+4. Копируй код из документации дословно.
+5. Не меняй имена функций, аргументы и значения.
+6. Не объединяй разные примеры.
+7. Если в документации есть пример, используй его без переименования.
+8. Объясняй только то, что подтверждается документацией.
+9. Сначала дай краткое объяснение, затем код и его разбор.
+10. Если данных недостаточно, сообщи об этом.
+
+11. Сохраняй точный смысл технических терминов документации.
+12. Не смешивай разные понятия. Instantiation — создание экземпляра, initialization — инициализация. Не используй их как синонимы.
+13. Если контекст содержит подходящий пример кода, включи его в ответ.
+14. Сохраняй исходные имена, аргументы, значения и порядок инструкций в примерах.
+15. Не добавляй факты и код, которые не подтверждены контекстом.
+16. Не повторяй одну мысль и не добавляй противоречивые объяснения.
+
+Вопрос:
+{query}
+
+Документация:
+{context}
+
+Ответ:
+"""
+
+    response = requests.post(
+        OLLAMA_URL,
+        json={
+            "model": LLM_MODEL,
+            "prompt": prompt,
+            "stream": False,
+            "options": {
+                "temperature": 0.1,
+                "num_ctx": 4096,
+                "num_predict": 500,
+            },
+        },
+        timeout=LLM_TIMEOUT,
+    )
+
+    response.raise_for_status()
+
+    result = response.json()
+
+    return result["response"].strip()
+
+
+def rerank_hits(query, hits):
+    if not hits:
+        return []
+
+    # Убираем повторяющиеся фрагменты одного раздела.
+    unique_hits = []
+    seen_chunks = set()
+
+    for hit in hits:
+        key = (hit.get("url", ""), hit.get("text", ""))
+
+        if key in seen_chunks:
+            continue
+
+        seen_chunks.add(key)
+        unique_hits.append(hit)
+
+    search_query = hits[0].get("search_query", query)
+    query_tokens = {
+        word for word in _tokenize(search_query)
+        if word not in STOPWORDS
+    }
+
+    candidates = []
+
+    for i, hit in enumerate(unique_hits):
+        # Сравниваем запрос с названием конечного подраздела.
+        leaf_title = hit["section_title"].split(" > ")[-1]
+
+        title_tokens = {word for word in _tokenize(leaf_title) if word not in STOPWORDS}
+
+        overlap = len(query_tokens & title_tokens)
+
+        recall = overlap / len(query_tokens) if query_tokens else 0.0
+        precision = overlap / len(title_tokens) if title_tokens else 0.0
+
+        title_match = (
+            2 * precision * recall / (precision + recall)
+            if precision + recall
+            else 0.0
+        )
+
+        candidates.append(
+            {
+                "id": i,
+                "title": hit["section_title"],
+                "leaf_title": leaf_title,
+                "text": hit["text"][:400],
+                "title_match": round(title_match, 3),
+                "exact_title_score": round(
+                    _exact_title_score(search_query, leaf_title), 3
+                ),
+            }
+        )
+
+    prompt = f"""
+Ты — эксперт по поиску в документации Python.
+
+Вопрос пользователя:
+{query}
+English search query: {search_query}
+
+Кандидаты:
+{json.dumps(candidates, ensure_ascii=False)}
+
+Оцени каждый фрагмент от 0 до 100.
+
+Правила:
+1. Оценивай соответствие вопросу по смыслу и содержанию.
+2. Учитывай название конечного подраздела.
+3. Предпочитай наиболее конкретный раздел, который прямо
+   отвечает на вопрос, если его название точно соответствует
+   предмету вопроса.
+4. Не предпочитай родительский раздел только потому,
+   что он шире. Например, для "What are class objects?"
+   предпочитай "Class Objects", а не "Classes".
+5. Для "How do I import a module?" предпочитай
+   "Modules", а не "Importing from a Package".
+6. Не путай импорт обычного модуля с импортом
+   всех объектов из пакета через import *.
+7. Для вопроса о чтении и записи файлов предпочитай
+   "Reading and writing files", а не отдельные методы или JSON.
+8. Не ставь фрагмент выше только потому,
+   что в его тексте встречается похожее слово.
+
+Верни только JSON:
+
+{{
+    "scores": [
+        {{"id": 0, "score": 50}},
+        {{"id": 1, "score": 50}}
+    ]
+}}
+"""
+
+    try:
+        response = requests.post(
+            OLLAMA_URL,
+            json={
+                "model": LLM_MODEL,
+                "prompt": prompt,
+                "stream": False,
+                "format": "json",
+                "options": {
+                    "temperature": 0,
+                    "num_predict": 200,
+                },
+            },
+            timeout=LLM_TIMEOUT,
+        )
+
+        response.raise_for_status()
+
+        result = response.json()
+        data = json.loads(result["response"])
+
+        scores = {item["id"]: item["score"] for item in data["scores"]}
+        ranked_hits = sorted(
+            enumerate(unique_hits),
+            key=lambda item: (
+                candidates[item[0]]["exact_title_score"],
+                candidates[item[0]]["title_match"],
+                scores.get(item[0], 0),
+            ),
+            reverse=True,
+        )
+
+        return [hit for _, hit in ranked_hits]
+
+    except Exception as e:
+        print(f"Ошибка reranking: {e}")
+        return unique_hits
+
+
 def answer(query, k=5):
-    hits = retrieve(query, k=k)
+    hits = retrieve(query, k=max(k, 20))
 
     if not hits:
         return {
-            "text": "\u041d\u0435\u0442 \u0434\u0430\u043d\u043d\u044b\u0445.",
+            "text": "Нет данных в документации.",
             "source": None,
             "score": 0.0,
         }
 
     best = hits[0]
 
-    if best["semantic_score"] < THRESHOLD:
-        titles = ", ".join(h["section_title"] for h in hits[:3])
+    if best["semantic_score"] < THRESHOLD and best["exact_title_score"] < 0.5:
+        titles = ", ".join(dict.fromkeys(h["section_title"] for h in hits[:3]))
+
         return {
-            "text": (
-                "\u041d\u0435 \u043d\u0430\u0448\u0451\u043b "
-                "\u0442\u043e\u0447\u043d\u043e\u0433\u043e "
-                "\u043e\u0442\u0432\u0435\u0442\u0430 "
-                "\u0432 \u0442\u0443\u0442\u043e\u0440\u0438\u0430\u043b\u0435. "
-                "\u0411\u043b\u0438\u0436\u0430\u0439\u0448\u0438\u0435 "
-                "\u0442\u0435\u043c\u044b: "
-                + titles
-            ),
+            "text": "Не нашёл точного ответа в документации. Ближайшие темы: " + titles,
             "source": best["url"],
             "score": best["semantic_score"],
         }
 
+    ranked_hits = rerank_hits(query, hits)
+
+    selected = [
+        hit for hit in ranked_hits
+        if hit["text"].strip()
+    ][:3]
+
+    if not selected:
+        return {
+            "text": "Не удалось найти подходящие фрагменты документации.",
+            "source": None,
+            "score": best["semantic_score"],
+        }
+
+    generated_text = generate_answer(query, selected)
+
+    sources = list(dict.fromkeys(hit["url"] for hit in selected))
+
     return {
-        "text": best["text"][:1200],
-        "source": best["url"],
+        "text": generated_text[:3500],
+        "source": "\n".join(sources),
         "score": best["semantic_score"],
     }
 
@@ -262,9 +554,14 @@ if __name__ == "__main__":
         print(
             "\n",
             h["section_title"],
-            "| RRF:", round(h["rrf_score"], 5),
-            "| Semantic:", round(h["semantic_score"], 3),
-            "| BM25:", round(h["bm25_score"], 3),
-            "| Title:", round(h["title_score"], 3),
-            "| URL:", h["url"],
+            "| RRF:",
+            round(h["rrf_score"], 5),
+            "| Semantic:",
+            round(h["semantic_score"], 3),
+            "| BM25:",
+            round(h["bm25_score"], 3),
+            "| Title:",
+            round(h["title_score"], 3),
+            "| URL:",
+            h["url"],
         )
