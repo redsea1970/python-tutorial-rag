@@ -40,3 +40,47 @@ flowchart TD
     L --> M[Ollama - Qwen 2.5 3B]
     M --> N[Answer with Sources]
     N --> O[Telegram Bot]
+```
+
+## Testing
+
+Install development dependencies:
+
+```bash
+python -m pip install -r requirements-dev.txt
+```
+
+Run unit tests:
+
+```bash
+python -m pytest
+```
+
+Latest results:
+
+- 82 tests passed.
+- 96.57% total code coverage.
+- Minimum required coverage: 95%.
+
+Coverage is measured with pytest-cov and configured in pytest.ini.
+
+## Retrieval Evaluation
+
+The retrieval pipeline is evaluated against 18 questions in eval/questions.jsonl.
+
+Run the evaluation in PowerShell:
+
+```powershell
+$env:PYTHONPATH = "."
+python eval\eval.py
+```
+
+Latest evaluation results:
+
+| Metric | Score |
+|---|---:|
+| Hit@1 | 1.0000 |
+| Hit@3 | 1.0000 |
+| MRR | 1.0000 |
+
+All 18 evaluation questions retrieved their expected documentation section at rank 1.

@@ -21,3 +21,9 @@ oop_practice/chat_history.json
 data/*_before_*.jsonl
 data/*_before_*.index
 data/*_before_*.json
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
